@@ -1,0 +1,9 @@
+proof.log — esc_b1c0e5fb34824c8e922e5871 (Lord Ledger)
+report.md: 22231 bytes, 22110 chars, SHA-256 189582297ff8d3d4557396b773adf1c93f86e66ec8c9baf80715f7cf39e73a2e
+housing-farm-rules-pull1.csv: 12 rows, 3382 bytes, SHA-256 98a71d9e074a606f01d45b53ef4f7f20a945770689bc054179667bc3a2380bb3
+housing-farm-rules-pull2.csv: 12 rows, 3382 bytes, SHA-256 98a71d9e074a606f01d45b53ef4f7f20a945770689bc054179667bc3a2380bb3
+housing-farm-rules-pull3.csv: 12 rows, 3382 bytes, SHA-256 98a71d9e074a606f01d45b53ef4f7f20a945770689bc054179667bc3a2380bb3
+Local self-check (playbook #12): all checks passed — see CHECKLIST.md.
+CSV SHA + row count verified against the filed PULL 3 progress note and the handoff table.
+All headline figures recomputed from the CSV bytes (2 decimals, half away from zero).
+Report under the 60,000-character cap.
