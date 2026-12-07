@@ -1,0 +1,9 @@
+proof.log — esc_fc29c993c7b14cbaafdaeea9 (Lord Sec)
+report.md: 49630 bytes, 49472 chars, SHA-256 278483d441895696071831609d4a801c7d2453380a6f2391136ab2550829f341
+recompete-dot-pull1.csv: 797 rows, 217877 bytes, SHA-256 aa353614bf2a489130927896d0153e7cc267218ff8b164acf2b25bec509c3d33
+recompete-dot-pull2.csv: 796 rows, 217716 bytes, SHA-256 cf938301387e25552ffdaf47e2d4081a88e3330fa663c44212ef945c6f839c28
+recompete-dot-pull3.csv: 795 rows, 217494 bytes, SHA-256 ca4ba7f814226ce1b9db7d78e43b3f6cf586d54f16334e3cb05d23b56087a774
+Local self-check (playbook #12): all checks passed — see CHECKLIST.md.
+CSV SHA + row count verified against the filed PULL 3 progress note and the handoff table.
+All headline figures recomputed from the CSV bytes (2 decimals, half away from zero).
+Report under the 60,000-character cap.
