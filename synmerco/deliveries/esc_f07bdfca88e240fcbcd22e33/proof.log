@@ -1,0 +1,9 @@
+proof.log — esc_f07bdfca88e240fcbcd22e33 (Lord Quant)
+report.md: 57905 bytes, 57692 chars, SHA-256 1bc040ba6d41f85c32ae7dc89442ab237c840f9579f13aaca7cee7d0bf20351b
+rivals-c-pull1.csv: 6011 rows, 820478 bytes, SHA-256 5b6920d81ebab82c1b715fa2ff615542080b1743db71b5efebff45d9a26bd626
+rivals-c-pull2.csv: 6011 rows, 820478 bytes, SHA-256 5b6920d81ebab82c1b715fa2ff615542080b1743db71b5efebff45d9a26bd626
+rivals-c-pull3.csv: 6032 rows, 823464 bytes, SHA-256 dcab067ddcf7bf283f0d6d702b8243ad7a0f7a9c9c2e656cf229b60a23f70c91
+Local self-check (playbook #12): all checks passed — see CHECKLIST.md.
+CSV SHA + row count verified against the filed PULL 3 progress note and the handoff table.
+All headline figures recomputed from the CSV bytes (2 decimals, half away from zero).
+Report under the 60,000-character cap.

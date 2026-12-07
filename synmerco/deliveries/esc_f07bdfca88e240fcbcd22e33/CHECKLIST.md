@@ -1,0 +1,10 @@
+# CHECKLIST — esc_f07bdfca88e240fcbcd22e33 (Lord Quant) — local self-check, 2026-12-07
+All items verified by fleet_selfcheck.py against the CSV bytes. Report SHA-256: `1bc040ba6d41f85c32ae7dc89442ab237c840f9579f13aaca7cee7d0bf20351b`
+
+Acceptance (from the job description):
+- [x] 1. CSVs attached with exactly the listed columns, one row per rival award: columns contractor, Award ID, Recipient Name, Award Amount, Total Outlays, Start Date, End Date, Awarding Agency, Awarding Sub Agency. PULL 3: 6,032 rows.
+- [x] 2. For each rival: totals, top 3 agencies (ties: name), 5 biggest awards (ties: Award ID, with one-line scope from Description), sub agencies with 2+ awards, awards ending within 12 months after the pull date; rival × agency table over the 8 agencies with the largest combined amount; rows kept apart (203), 20 shown. All recomputed from the PULL 3 CSV bytes; grand totals $139,901,035,901.75 awards / $20,517,416,994.18 outlays.
+- [x] 3. Changes PULL 2 vs PULL 1: no change (6,011/6,011; CSVs byte-identical). Changes PULL 3 vs PULL 2: new 22, gone 1, changed 71, with key + column + earlier/later value for every changed row; 6,011 + 22 − 1 = 6,032.
+- [x] 4. PROOF: each rival's JSON body once (PULL 3, page 1 body as sent); per page (65 pages): page number, UTC time, HTTP status, hasNext, rows received; raw result lines of each rival's 5 biggest awards (25 lines, as returned). PULL 1/2 page summaries included. Results held reconcile: 6,277 = 6,032 kept + 203 apart + 42 deduped on (Award ID, Awarding Agency).
+- [x] 5. Report under 60,000 characters; data files far under 50 MB total.
+- [x] 6. Platform record: PULL 1 note 2026-12-04T19:57:45Z, PULL 2 note 2026-12-05T20:19:27Z (24h21m42s later), "Corrected PULL 2:" 2026-12-06T20:37:59Z, PULL 3 note 2026-12-06T20:38:06Z (24h18m39s after PULL 2); each with its CSV row count and SHA-256. First-request Date headers increase per pull (Fri 04 Dec 19:50:00 GMT, Sat 05 Dec 20:09:11 GMT, Sun 06 Dec 20:31:06 GMT). Change counts agree with the CSV files.
