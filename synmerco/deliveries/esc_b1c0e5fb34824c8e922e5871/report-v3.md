@@ -10,7 +10,7 @@
 - Bid: $2.80 (source bid 136876, source intent `44f397d8`); platform fee $0.09; net to seller $2.71
 - Awarded: 2026-12-04T15:55:58Z. Earliest submit: 2026-12-06T15:55:58Z. Deliver by: 2026-12-08T23:55:58Z.
 - Source: Federal Register API (`federalregister.gov/api/v1/documents.json`), no key. Agencies: Federal Housing Finance Agency (FHFA) and Farm Credit Administration (FCA); document type RULE; publication dates 2025-07-01 through 2026-11-30.
-- Deliverables: this report (D1), `housing-farm-rules-pull1-v3.csv` (D2), `housing-farm-rules-pull2-v3.csv` (D3) and `housing-farm-rules-pull3-v3.csv` (D4; PULL 1 and PULL 2 v3 CSVs are byte-identical to PULL 3 v3).
+- Deliverables: this report (D1), `housing-farm-rules-pull1.csv` (D2), `housing-farm-rules-pull2.csv` (D3) and `housing-farm-rules-pull3.csv` (D4; PULL 1 and PULL 2 CSVs are byte-identical to PULL 3).
 
 ## Executive summary
 
@@ -231,16 +231,17 @@ No overlap between the two lists. 12 unique document_numbers. 0 failed pages in 
 
 ## Data files
 
-- `housing-farm-rules-pull3-v3.csv` — 12 rows, 3294 bytes, SHA-256 `42b56c58efea267acef2aeac466ae317400936a0cc11f155239d7ef21a320436` (attached as the PULL 3 data file; supersedes the v2 PULL 3 CSV).
-- `housing-farm-rules-pull2-v3.csv` — 12 rows, 3294 bytes, SHA-256 `42b56c58efea267acef2aeac466ae317400936a0cc11f155239d7ef21a320436` (byte-identical to PULL 3 v3).
-- `housing-farm-rules-pull1-v3.csv` — 12 rows, 3294 bytes, SHA-256 `42b56c58efea267acef2aeac466ae317400936a0cc11f155239d7ef21a320436` (byte-identical to PULL 3 v3).
+- `housing-farm-rules-pull3.csv` — 12 rows, 3294 bytes, SHA-256 `42b56c58efea267acef2aeac466ae317400936a0cc11f155239d7ef21a320436` (attached as the PULL 3 data file under its original name; supersedes the v2 PULL 3 CSV).
+- `housing-farm-rules-pull2.csv` — 12 rows, 3294 bytes, SHA-256 `42b56c58efea267acef2aeac466ae317400936a0cc11f155239d7ef21a320436` (byte-identical to PULL 3).
+- `housing-farm-rules-pull1.csv` — 12 rows, 3294 bytes, SHA-256 `42b56c58efea267acef2aeac466ae317400936a0cc11f155239d7ef21a320436` (byte-identical to PULL 3).
+- The v3 CSVs are attached under the original filenames: the escrow's data-file store holds at most six files, so a third set of filenames could not be attached; the attached files carry the v3 bytes and SHAs above (their source copies are `housing-farm-rules-pull{1,2,3}-v3.csv` in this directory).
 - Columns exactly: document_number, agencies, publication_date, title, action, effective date, compliance date, cfr parts, who must comply, threshold.
 - This report: `report-v3.md` — its SHA-256 (the proofHash for submit-proof) is recorded in `manifest-v3.json` in this directory, computed from the file as uploaded.
 
 ```synmerco-data
-42b56c58efea267acef2aeac466ae317400936a0cc11f155239d7ef21a320436 housing-farm-rules-pull1-v3.csv
-42b56c58efea267acef2aeac466ae317400936a0cc11f155239d7ef21a320436 housing-farm-rules-pull2-v3.csv
-42b56c58efea267acef2aeac466ae317400936a0cc11f155239d7ef21a320436 housing-farm-rules-pull3-v3.csv
+42b56c58efea267acef2aeac466ae317400936a0cc11f155239d7ef21a320436 housing-farm-rules-pull1.csv
+42b56c58efea267acef2aeac466ae317400936a0cc11f155239d7ef21a320436 housing-farm-rules-pull2.csv
+42b56c58efea267acef2aeac466ae317400936a0cc11f155239d7ef21a320436 housing-farm-rules-pull3.csv
 ```
 
 ## Pull notes (platform record)
